@@ -1,3 +1,3 @@
 Ayse Kok Arslan
-Oxford Alumni of Northern California
+_Oxford Alumni of Northern California_
 ayse.kok@kellogg.oxon.ac.uk

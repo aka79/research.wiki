@@ -10,7 +10,11 @@
 
 * Arslan, A.K.(2021) [A Tool Development Framework to Support Design Thinking for Software Engineering](https://rajpub.com/index.php/ijct/article/view/8998), International Journal of Computers & Technology,Vol 21 (2021), 
 
-* Arslan, A.K.(2021) [An Exploratory Model of Learning Styles Based on Agent Learning](http://dx.doi.org/10.18686/ahe.v2i2.1088), Universe Scientific Publication , Advances in Higher Education; 
+* Arslan, A.K.(2021) [An Exploratory Model of Learning Styles Based on Agent Learning](http://dx.doi.org/10.18686/ahe.v2i2.1088), Universe Scientific Publication , Advances in Higher Education.
+
+* Arslan, A.K.(2020) [Techniques And Technologies To Combat ‘Mis- & Dis-information’ In Open Internet](https://www.gfcyber.org/techniques-and-technologies-to-combat-mis-dis-information-in-open-internet/), Conceptual Paper for GFCYBER.
+
+* Arslan, A.K.(2020) [A Trust-Based Fairness Design For Recommendation Systems In The Cyberspace](https://www.gfcyber.org/a-trust-based-fairness-design-for-recommendation-systems-in-the-cyberspace/), Conceptual Paper for GFCYBER.
 
 * Arslan, A.K.(2019) [Towards a Collaborative Trust-Based Debugging Model for the Telecom Industry](https://econpapers.repec.org/article/ibnnctjnl/v_3a4_3ay_3a2019_3ai_3a1_3ap_3a36.htm), Network and Communication Technologies, 2019, Vol. 4, Issue 1, 36, 
 

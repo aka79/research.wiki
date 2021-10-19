@@ -10,15 +10,20 @@
 
 * Arslan, A.K.(2021) [A Tool Development Framework to Support Design Thinking for Software Engineering](https://rajpub.com/index.php/ijct/article/view/8998), International Journal of Computers & Technology,Vol 21 (2021), 
 
-* Kok, A. (2014). [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), 193-207. Retrieved October 19, 2021.
-
 * Arslan, A.K.(2021) [An Exploratory Model of Learning Styles Based on Agent Learning](http://dx.doi.org/10.18686/ahe.v2i2.1088), Universe Scientific Publication , Advances in Higher Education; 
 
 * Arslan, A.K.(2019) [Towards a Collaborative Trust-Based Debugging Model for the Telecom Industry](https://econpapers.repec.org/article/ibnnctjnl/v_3a4_3ay_3a2019_3ai_3a1_3ap_3a36.htm), Network and Communication Technologies, 2019, Vol. 4, Issue 1, 36, 
 
-* Arslan, A.K.(2019) [A Design Model of Embedded Engineering Learning on Social Cloud](https://www.igi-global.com/chapter/a-design-model-of-embedded-engineering-learning-on-social-cloud/211047), In 'Analyzing Human Behavior in Cyberspace', IGI Publications, 
+* Arslan, A.K.(2019) [A Design Model of Embedded Engineering Learning on Social Cloud](https://www.igi-global.com/chapter/a-design-model-of-embedded-engineering-learning-on-social-cloud/211047), In 'Analyzing Human Behavior in Cyberspace', IGI Publications.
+
+* Kok, A. (2014). [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), 193-207. Retrieved October 19, 2021.
+
 
 Books
 
-https://www.buecher.de/shop/englische-buecher/the-use-of-online-collaboration-tools-for-employee-volunteering/kok-ayse/products_products/detail/prod_id/44826028/
+* Kok, A. (2017). [Cultural, Behavioral, and Social Considerations in Electronic Collaboration](https://www.amazon.com/Cultural-Behavioral-Considerations-Electronic-Collaboration/dp/1466695560/ref=sr_1_5?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-5&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) IGI Publishers
+
+* Kok, A. (2016). [Proliferation of Open Government Initiatives and Systems (Advances in Electronic Government, Digital Divide, and Regional Development](https://www.amazon.com/Proliferation-Government-Initiatives-Electronic-Development/dp/1522549870/ref=sr_1_8?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-8&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) River Publishing
+
+* Kok, A. (2014). [The Use of Online Collaboration Tools for Employee Volunteering: A Case Study of IBM's CSC Program](https://www.amazon.com/Online-Collaboration-Tools-Employee-Volunteering/dp/879337917X/ref=sr_1_3?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-3&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) River Publishing
 

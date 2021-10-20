@@ -24,8 +24,7 @@
 
 * Kok, A. (2014) [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), 193-207. Retrieved October 19, 2021.
 
-
-Books
+**Books**
 
 * Kok, A. (2017). [Cultural, Behavioral, and Social Considerations in Electronic Collaboration](https://www.amazon.com/Cultural-Behavioral-Considerations-Electronic-Collaboration/dp/1466695560/ref=sr_1_5?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-5&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) IGI Publishers
 

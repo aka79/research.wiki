@@ -22,9 +22,9 @@
 
 * Arslan, A.K.(2019) [A Design Model of Embedded Engineering Learning on Social Cloud](https://www.igi-global.com/chapter/a-design-model-of-embedded-engineering-learning-on-social-cloud/211047), In 'Analyzing Human Behavior in Cyberspace', IGI Publications.
 
-* Kok, A. (2016) [Creating Life-long Learning Scenarios in Virtual Worlds.](https://cdn.intechopen.com/pdfs/31954/InTech-Creating_life_long_learning_scenarios_in_virtual_worlds.pdf) InTech Open, 19(1), 13-27. Retrieved October 19, 2021.
+* Kok, A. (2016) [Creating Life-long Learning Scenarios in Virtual Worlds.](https://cdn.intechopen.com/pdfs/31954/InTech-Creating_life_long_learning_scenarios_in_virtual_worlds.pdf) InTech Open, 19(1), 13-27. 
 
-* Kok, A. (2014) [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), 193-207. Retrieved October 19, 2021.
+* Kok, A. (2014) [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), 193-207.
 
 **Books**
 

@@ -18,6 +18,12 @@
 
 * Arslan, A.K.(2020) [A Trust-Based Fairness Design for Recommendation Systems In The Cyberspace](https://www.gfcyber.org/a-trust-based-fairness-design-for-recommendation-systems-in-the-cyberspace/), Conceptual Paper for GFCYBER.
 
+* Arslan, A.K.(2019) [A Debate on Going Dark](https://www.gfcyber.org/a-debate-on-going-dark/), Global Foundation for Cyber Studies and Research, White Paper, 2019.
+
+* Arslan, A.K.(2019) [Developing Trust in Cyberspace in The Age of Artificial Intelligence](https://www.gfcyber.org/developing-trust-in-cyberspace-in-the-age-of-artificial-intelligence/), Global Foundation for Cyber Studies and Research, White Paper, 2019.
+
+* Arslan, A.K.(2019) [A System Design For A Collaborative Ecosystem Based On Trust Within The Cyberspace](https://www.gfcyber.org/a-system-design-for-a-collaborative-ecosystem-based-on-trust-within-the-cyberspace/), Global Foundation for Cyber Studies and Research, White Paper, 2019.
+
 * Arslan, A.K.(2019) [Towards a Collaborative Trust-Based Debugging Model for the Telecom Industry](https://econpapers.repec.org/article/ibnnctjnl/v_3a4_3ay_3a2019_3ai_3a1_3ap_3a36.htm), Network and Communication Technologies, 2019, Vol. 4, Issue 1, 36, 
 
 * Arslan, A.K.(2019) [A Design Model of Embedded Engineering Learning on Social Cloud](https://www.igi-global.com/chapter/a-design-model-of-embedded-engineering-learning-on-social-cloud/211047), In 'Analyzing Human Behavior in Cyberspace', IGI Publications.

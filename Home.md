@@ -45,9 +45,7 @@
 * Kok, A. (2010) [C-Thinking via E-learning: A Conceptual Paper about the Use of Digital
 Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-content/uploads/ijds/published-papers/volume-1-2010/C-Thinking-via-E-learning-A-Conceptual-Paper-about-the-Use-of-Digital-Learning-Tools-for-Reflective-Thinking.pdf) International Journal of Digital Society (IJDS), Volume 1, Issue 1.
 
-* Kok, A. (2010). [From Fundamentalists to Structuralists: Bridging the Digital Divide] (https://www.learntechlib.org/p/194477/) Journal of Educational Technology, 7(3), 1-12.
-
-* Kok, A. (2009) [Understanding the Technology Enhanced Learning Environments from A Cognitive Perspective](https://files.eric.ed.gov/fulltext/EJ1065719.pdf) CCSE, 2(4).
+* Kok, A. (2010). [From Fundamentalists to Structuralists: Bridging the Digital Divide](https://www.learntechlib.org/p/194477/) Journal of Educational Technology, 7(3), 1-12.
 
 * Kok, A. (2009) [Understanding the Technology Enhanced Learning Environments from A Cognitive Perspective](https://files.eric.ed.gov/fulltext/EJ1065719.pdf) CCSE, 2(4).
 

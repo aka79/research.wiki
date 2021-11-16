@@ -1,16 +1,18 @@
 **Selected Publications**
 
-* Arslan, A.K.(2021) [AN EMPIRICAL MODEL FOR EXPLORING AI IN GOVERNMENT: PUTTING SOCIO-TECHNOLOGICAL SYSTEMS PERSPECTIVES INTO USE](https://doi.org/10.24297/ijct.v21i.8999), INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY , Volume 21, pp 14-25; 
+* Arslan, A.K.(2020) [A Design Framework For Auditing AI](https://www.jmest.org/wp-content/uploads/JMESTN42353353.pdf), Journal of Multidisciplinary Engineering Science and Technology, Volume:7:10. 
 
-* Arslan, A.K.(2021) [MODEL CREATION FOR AI IN A GRAPHIC PROGRAMMING ENVIRONMENT THROUGH OPEN-SOURCE BLOCK-BASED PROGRAMMING](https://web.b.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=09765697&AN=149997305&h=JyW2YKGRwt4sUin7aHg%2bjs%2byB0p0fOpqVjff4fKi1BV9Y%2fSPeX5ENiXXBtIRZbYwi7nDlilLpv2EePLigc7lMQ%3d%3d&crl=f&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d09765697%26AN%3d149997305), International Journal of Advanced Research in Computer Science . Mar/Apr2021, Vol. 12 Issue 2, p18-24. 7p.
+* Arslan, A.K.(2021) [AN EMPIRICAL MODEL FOR EXPLORING AI IN GOVERNMENT: PUTTING SOCIO-TECHNOLOGICAL SYSTEMS PERSPECTIVES INTO USE](https://doi.org/10.24297/ijct.v21i.8999), INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY , Volume 21, pp 14-25. 
 
-* Arslan, A.K.(2021) [A Development Framework for a Conversational Agent to Explore Machine Learning Concepts](https://www.csitcp.com/abstract/11/1110csit04), Computer Science & Engineering - Information Technology - Information Systems,Vol 11 (10), 
+* Arslan, A.K.(2021) [MODEL CREATION FOR AI IN A GRAPHIC PROGRAMMING ENVIRONMENT THROUGH OPEN-SOURCE BLOCK-BASED PROGRAMMING](https://web.b.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=09765697&AN=149997305&h=JyW2YKGRwt4sUin7aHg%2bjs%2byB0p0fOpqVjff4fKi1BV9Y%2fSPeX5ENiXXBtIRZbYwi7nDlilLpv2EePLigc7lMQ%3d%3d&crl=f&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d09765697%26AN%3d149997305), International Journal of Advanced Research in Computer Science . Mar/Apr2021, Vol. 12 Issue 2, p18-24.
 
-* Arslan, A.K.(2021) [An Empirical Model For Validity And Verification Of AI Behavior: Overcoming Ai Hazards In Neural Networks](https://rajpub.com/index.php/ijct/article/view/9009), International Journal of Computers & Technology,Vol 21 (2021), 
+* Arslan, A.K.(2021) [A Development Framework for a Conversational Agent to Explore Machine Learning Concepts](https://www.csitcp.com/abstract/11/1110csit04), Computer Science & Engineering - Information Technology - Information Systems,Vol 11 (10). 
 
-* Arslan, A.K.(2021) [A Tool Development Framework to Support Design Thinking for Software Engineering](https://rajpub.com/index.php/ijct/article/view/8998), International Journal of Computers & Technology,Vol 21 (2021),
+* Arslan, A.K.(2021) [An Empirical Model For Validity And Verification Of AI Behavior: Overcoming Ai Hazards In Neural Networks](https://rajpub.com/index.php/ijct/article/view/9009), International Journal of Computers & Technology,Vol 21 (2021). 
 
-* Arslan, A.K.(2021) [An Empirical Model Integrating AI into Government](https://www.ijiesr.com/current-publication.html#) International Journal of Innovation Engineering and Science Research, Volume 5, Issue 4, Pp. 62 – 75. 2021. 
+* Arslan, A.K.(2021) [A Tool Development Framework to Support Design Thinking for Software Engineering](https://rajpub.com/index.php/ijct/article/view/8998), International Journal of Computers & Technology,Vol 21 (2021).
+
+* Arslan, A.K.(2021) [An Empirical Model Integrating AI into Government](https://www.ijiesr.com/current-publication.html#) International Journal of Innovation Engineering and Science Research, Volume 5, Issue 4, Pp. 62 – 75. 
 
 * Arslan, A.K.(2021) [An Exploratory Model of Learning Styles Based on Agent Learning](http://dx.doi.org/10.18686/ahe.v2i2.1088), Universe Scientific Publication , Advances in Higher Education.
 
@@ -24,15 +26,30 @@
 
 * Arslan, A.K.(2019) [A System Design For A Collaborative Ecosystem Based On Trust Within The Cyberspace](https://www.gfcyber.org/a-system-design-for-a-collaborative-ecosystem-based-on-trust-within-the-cyberspace/), Global Foundation for Cyber Studies and Research, White Paper, 2019.
 
-* Arslan, A.K.(2019) [Towards a Collaborative Trust-Based Debugging Model for the Telecom Industry](https://econpapers.repec.org/article/ibnnctjnl/v_3a4_3ay_3a2019_3ai_3a1_3ap_3a36.htm), Network and Communication Technologies, 2019, Vol. 4, Issue 1, 36, 
+* Arslan, A.K.(2019) [Towards a Collaborative Trust-Based Debugging Model for the Telecom Industry](https://econpapers.repec.org/article/ibnnctjnl/v_3a4_3ay_3a2019_3ai_3a1_3ap_3a36.htm), Network and Communication Technologies, 2019, Vol. 4, Issue 1.
 
 * Arslan, A.K.(2019) [A Design Model of Embedded Engineering Learning on Social Cloud](https://www.igi-global.com/chapter/a-design-model-of-embedded-engineering-learning-on-social-cloud/211047), In 'Analyzing Human Behavior in Cyberspace', IGI Publications.
 
 * Arslan, A.K.(2017) [Use of the Wiki Technology in Academic Partnerships](http://www.itdl.org/Journal/Nov_09/article04.htm). ITDL, Vol.6, Issue:11.
 
-* Kok, A. (2016) [Creating Life-long Learning Scenarios in Virtual Worlds.](https://cdn.intechopen.com/pdfs/31954/InTech-Creating_life_long_learning_scenarios_in_virtual_worlds.pdf) InTech Open, 19(1), 13-27. 
+* Kok, A. (2016) [Creating Life-long Learning Scenarios in Virtual Worlds.](https://cdn.intechopen.com/pdfs/31954/InTech-Creating_life_long_learning_scenarios_in_virtual_worlds.pdf) InTech Open, 19(1), pp. 13-27. 
 
-* Kok, A. (2014) [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), 193-207.
+* Kok, A.(2015) [Integration of Web 2.0 Tools in to Non-formal Learning Practices: A Case Study of IBM](https://www.sciencedirect.com/science/article/pii/S1877042815005200), IETC, 2015, Vol. 3, Issue 5. 
+
+* Kok, A. (2014) [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), pp. 193-207.
+
+* Kok, A. (2013) [Behind the Scenes with a Video Training Platform: The Challenges of Researching the Provision of Open Educational Resources](https://m.scirp.org/papers/36990) AIT, 3(4).
+
+* Kok, A. (2010) [DEMYSTIFYING VIRTUAL COMMUNITIES OF PRACTICE: A Case Study of IBM.](https://web.a.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=13026488&AN=52686861&h=0qjg5wwyMxprP5VcdCg4F8Pq8oJiYTVYvWJ%2f9%2fkvf5%2fkGZjfmO7bayuTHvI2xgbyuR2lO36g6Qt%2fzfScCnWjXg%3d%3d&crl=c&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d13026488%26AN%3d52686861) TOJDE, 11(3).
+
+* Kok, A. (2010) [C-Thinking via E-learning: A Conceptual Paper about the Use of Digital
+Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-content/uploads/ijds/published-papers/volume-1-2010/C-Thinking-via-E-learning-A-Conceptual-Paper-about-the-Use-of-Digital-Learning-Tools-for-Reflective-Thinking.pdf) International Journal of Digital Society (IJDS), Volume 1, Issue 1.
+
+* Kok, A. (2010). [From Fundamentalists to Structuralists: Bridging the Digital Divide] (https://www.learntechlib.org/p/194477/) Journal of Educational Technology, 7(3), 1-12.
+
+* Kok, A. (2009) [Understanding the Technology Enhanced Learning Environments from A Cognitive Perspective](https://files.eric.ed.gov/fulltext/EJ1065719.pdf) CCSE, 2(4).
+
+* Kok, A. (2009) [Understanding the Technology Enhanced Learning Environments from A Cognitive Perspective](https://files.eric.ed.gov/fulltext/EJ1065719.pdf) CCSE, 2(4).
 
 **Books**
 

@@ -4,7 +4,7 @@
 
 * Arslan, A.K.(2021) [AN EMPIRICAL MODEL FOR EXPLORING AI IN GOVERNMENT: PUTTING SOCIO-TECHNOLOGICAL SYSTEMS PERSPECTIVES INTO USE](https://doi.org/10.24297/ijct.v21i.8999), INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY , Volume 21, pp 14-25. 
 
-* Arslan, A.K.(2021) [MODEL CREATION FOR AI IN A GRAPHIC PROGRAMMING ENVIRONMENT THROUGH OPEN-SOURCE BLOCK-BASED PROGRAMMING](https://web.b.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=09765697&AN=149997305&h=JyW2YKGRwt4sUin7aHg%2bjs%2byB0p0fOpqVjff4fKi1BV9Y%2fSPeX5ENiXXBtIRZbYwi7nDlilLpv2EePLigc7lMQ%3d%3d&crl=f&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d09765697%26AN%3d149997305), International Journal of Advanced Research in Computer Science . Mar/Apr2021, Vol. 12 Issue 2, p18-24.
+* Arslan, A.K.(2021) [MODEL CREATION FOR AI IN A GRAPHIC PROGRAMMING ENVIRONMENT THROUGH OPEN-SOURCE BLOCK-BASED PROGRAMMING](https://web.s.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=09765697&AN=149997305&h=JyW2YKGRwt4sUin7aHg%2bjs%2byB0p0fOpqVjff4fKi1BV9Y%2fSPeX5ENiXXBtIRZbYwi7nDlilLpv2EePLigc7lMQ%3d%3d&crl=f&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d09765697%26AN%3d1499973055), International Journal of Advanced Research in Computer Science . Mar/Apr2021, Vol. 12 Issue 2, p18-24.
 
 * Arslan, A.K.(2021) [A Development Framework for a Conversational Agent to Explore Machine Learning Concepts](https://www.csitcp.com/abstract/11/1110csit04), Computer Science & Engineering - Information Technology - Information Systems,Vol 11 (10). 
 

@@ -12,7 +12,9 @@
 
 * Arslan, A.K.(2021) [A Tool Development Framework to Support Design Thinking for Software Engineering](https://rajpub.com/index.php/ijct/article/view/8998), International Journal of Computers & Technology,Vol 21 (2021).
 
-* Arslan, A.K.(2021) [An Empirical Model Integrating AI into Government](https://www.ijiesr.com/current-publication.html#) International Journal of Innovation Engineering and Science Research, Volume 5, Issue 4, Pp. 62 – 75. 
+* Arslan, A.K.(2021) [An Empirical Model for Integrating AI into Government](https://www.ijiesr.com/current-publication.html#) International Journal of Innovation Engineering and Science Research, Volume 5, Issue 4, Pp. 62 – 75. 
+
+* Arslan, A.K.(2020) [A Model of Acceptance for Governing AI](http://www.journalcra.com/article/empirical-model-integrating-ai-government), Journal of Current Research, Volume:13:12.
 
 * Arslan, A.K.(2021) [An Exploratory Model of Learning Styles Based on Agent Learning](http://dx.doi.org/10.18686/ahe.v2i2.1088), Universe Scientific Publication , Advances in Higher Education.
 

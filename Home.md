@@ -1,5 +1,7 @@
 **Selected Publications**
 
+* Arslan, A.K.(2022) [RETHINKING ROBUSTNESS IN MACHINE LEARNING: USE OF GENERATIVE ADVERSARIAL NETWORKS FOR ENHANCED ROBUSTNESS](http://www.ijarcs.info/index.php/Ijarcs/article/view/6801), International Journal of Advanced Research in Computer Science, Volume:13:1. 
+
 * Arslan, A.K.(2022) [DEMYSTIFYING UX FOR AI: A BALANCED DESIGN APPROACH FOR ML](https://www.ijasr.org/paper/IJASR0042635.pdf), International Journal of Applied Science and Research, Volume:5:1. 
 
 * Arslan, A.K.(2021) [A Design Framework For Auditing AI](https://www.jmest.org/wp-content/uploads/JMESTN42353353.pdf), Journal of Multidisciplinary Engineering Science and Technology, Volume:7:10. 

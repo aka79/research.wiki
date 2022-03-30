@@ -6,6 +6,8 @@
 
 * Arslan, A.K.(2022) [DEMYSTIFYING UX FOR AI: A BALANCED DESIGN APPROACH FOR ML](https://www.ijasr.org/paper/IJASR0042635.pdf), International Journal of Applied Science and Research, Volume:5:1. 
 
+* Arslan, A.K.(2021) [Developing a Conversational Agent to Explore Machine Learning Concepts](https://rajpub.com/index.php/ijct/article/view/9000), INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY, Volume:21:1. 
+
 * Arslan, A.K.(2021) [A Design Framework For Auditing AI](https://www.jmest.org/wp-content/uploads/JMESTN42353353.pdf), Journal of Multidisciplinary Engineering Science and Technology, Volume:7:10. 
 
 * Arslan, A.K.(2021) [AN EMPIRICAL MODEL FOR EXPLORING AI IN GOVERNMENT: PUTTING SOCIO-TECHNOLOGICAL SYSTEMS PERSPECTIVES INTO USE](https://doi.org/10.24297/ijct.v21i.8999), INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY , Volume 21, pp 14-25. 
@@ -37,6 +39,10 @@
 * Arslan, A.K.(2019) [Towards a Collaborative Trust-Based Debugging Model for the Telecom Industry](https://econpapers.repec.org/article/ibnnctjnl/v_3a4_3ay_3a2019_3ai_3a1_3ap_3a36.htm), Network and Communication Technologies, 2019, Vol. 4, Issue 1.
 
 * Arslan, A.K.(2019) [A Design Model of Embedded Engineering Learning on Social Cloud](https://www.igi-global.com/chapter/a-design-model-of-embedded-engineering-learning-on-social-cloud/211047), In 'Analyzing Human Behavior in Cyberspace', IGI Publications.
+
+* Arslan, A.K.(2018) [Fact or Myth? An Overview of MooCs for their Capacity to Bridge the Skills Gap](https://ojs.usp-pl.com/index.php/Advances-in-Higher-Education/article/view/1089), OJS, 18(1).
+
+* Arslan, A.K.(2018) [An Exploratory Model of Learning Styles Based on Agent Learning](https://ojs.usp-pl.com/index.php/ADVANCES-IN-HIGHER-EDUCATION/article/view/1088), OJS, 18(1).
 
 * Arslan, A.K.(2017) [Use of the Wiki Technology in Academic Partnerships](http://www.itdl.org/Journal/Nov_09/article04.htm). ITDL, Vol.6, Issue:11.
 

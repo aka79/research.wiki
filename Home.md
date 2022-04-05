@@ -1,5 +1,7 @@
 **Selected Publications**
 
+* Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/papers/v7-i03/3.202203337.pdf), International Journal of Latest Engineering Research and Applications, pp 20 - 26, Vol 07 - No. 03, 2022. 
+
 * Arslan, A.K.(2022) [USE OF GENERATIVE ADVERSARIAL NETWORKS FOR ENHANCED ROBUSTNESS](https://saspublishers.com/journal-details/sjet/116/1104/), Scholars Journal of Engineering and Technology, Volume:10:3. 
 
 * Arslan, A.K.(2022) [RETHINKING ROBUSTNESS IN MACHINE LEARNING: EXPLORING USE OF GENERATIVE ADVERSARIAL NETWORKS](http://www.ijarcs.info/index.php/Ijarcs/article/view/6801), International Journal of Advanced Research in Computer Science, Volume:13:1. 

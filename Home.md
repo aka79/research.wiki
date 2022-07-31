@@ -1,5 +1,10 @@
 **Selected Publications**
 
+* Arslan, A.K.(2022) [Overcoming Informational Vulnerabilities By
+Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JMESRN42350017.pdf), Journal of Multidisciplinary Engineering Science and Research (JMESR), Vol 01 - No. 01, 2022. 
+
+* Arslan, A.K.(2022) [Exploring Models & Techniques For AI-driven Assessment](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JMESRN42350013.pdf), Journal of Multidisciplinary Engineering Science and Research (JMESR), Vol 01 - No. 01, 2022. 
+
 * Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/papers/v7-i03/3.202203337.pdf), International Journal of Latest Engineering Research and Applications, pp 20 - 26, Vol 07 - No. 03, 2022. 
 
 * Arslan, A.K.(2022) [USE OF GENERATIVE ADVERSARIAL NETWORKS FOR ENHANCED ROBUSTNESS](https://saspublishers.com/journal-details/sjet/116/1104/), Scholars Journal of Engineering and Technology, Volume:10:3. 

@@ -1,5 +1,8 @@
 **Selected Publications**
 
+* Arslan, A.K.(2022) [IMPLEMENTING CONTINUAL LEARNING SCENARIOS: REVIEW OF A ML
+TECHNQIUE](https://www.ijasr.org/paper/IJASR0042719.pdf), International Journal of Applied Science and Research (IJASR), Vol 05 - No. 04, 2022.
+
 * Arslan, A.K.(2022) [Overcoming Informational Vulnerabilities By
 Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JMESRN42350017.pdf), Journal of Multidisciplinary Engineering Science and Research (JMESR), Vol 01 - No. 01, 2022. 
 

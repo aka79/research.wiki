@@ -1,5 +1,9 @@
 **Selected Publications**
 
+* Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/vol7-iss3.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 03, 2022.
+
+* Arslan, A.K.(2022) [Rethinking Robustness in Machine Learning: Use of Generative Adversarial Networks for Enhanced Robustness](http://www.ijlera.com/vol7-iss2.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 02, 2022.
+
 * Arslan, A.K.(2022) [IMPLEMENTING CONTINUAL LEARNING SCENARIOS: REVIEW OF A ML
 TECHNQIUE](https://www.ijasr.org/paper/IJASR0042719.pdf), International Journal of Applied Science and Research (IJASR), Vol 05 - No. 04, 2022.
 

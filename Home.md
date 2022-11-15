@@ -1,5 +1,9 @@
 **Selected Publications**
 
+* Arslan, A.K.(2022) [ML-Based Classification System as a Mapping Technique of Massive Open Online Courses](http://www.ijlera.com/vol7-iss11.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
+
+* Arslan, A.K.(2022) [Heuristics for Evaluating Artificial Intelligence: Appreciating Context in Modelling](http://www.ijlera.com/vol7-iss11.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
+
 * Arslan, A.K.(2022) [Designing Frameworks for Reliability in Deep Learning Systems](https://everant.org/index.php/etj/article/view/743), Engineering and Technology Journal(ETJ), Vol 07 - No. 02, 2022.
 
 * Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/vol7-iss3.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 03, 2022.

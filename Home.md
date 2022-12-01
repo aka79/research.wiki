@@ -1,5 +1,8 @@
 **Selected Publications**
 
+
+* Arslan, A.K.(2022) [Exploring ML-based Classification System for Digital Learning Platforms: A Mapping Technique of Massive Open Online Courses](http://journals.uran.ua/tarp/article/view/267263), Information and control systems, Vol 05 - No. 2 (67).
+
 * Arslan, A.K.(2022) [ML-Based Classification System as a Mapping Technique of Massive Open Online Courses](http://www.ijlera.com/vol7-iss11.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Heuristics for Evaluating Artificial Intelligence: Appreciating Context in Modelling](http://www.ijlera.com/vol7-iss11.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.

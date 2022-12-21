@@ -1,6 +1,8 @@
 **Selected Publications**
 
-* Arslan, A.K.(2022) [A Benchmark Model for Language Models towards Increased Transparency](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
+* Arslan, A.K.(2022) [A Research Study on Language Models towards Increased Transparency](https://gsarpublishers.com/gjet-vol-1-issue-9-december/), Global Journal of Engineering and Technology (GJET), Vol 01 - No. 9, 2022.
+
+* Arslan, A.K.(2022) [A Benchmark Model for Language Models towards More Transparency](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Classifying Digital Learning Platforms Based on an ML-based Mapping Technique](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 

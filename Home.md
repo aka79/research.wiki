@@ -2,17 +2,9 @@
 
 * Arslan, A.K.(2022) [A Research Study on Language Models towards Increased Transparency](https://gsarpublishers.com/gjet-vol-1-issue-9-december/), Global Journal of Engineering and Technology (GJET), Vol 01 - No. 9, 2022.
 
-* Arslan, A.K.(2022) [A Benchmark Model for Language Models towards More Transparency](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
-
-* Arslan, A.K.(2022) [Classifying Digital Learning Platforms Based on an ML-based Mapping Technique](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
-
 * Arslan, A.K.(2022) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [A Benchmark Model for Language Models towards Increased Transparency](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
-
-* Arslan, A.K.(2022) [Exploring ML-based Classification System for Digital Learning Platforms: A Mapping Technique of Massive Open Online Courses](http://journals.uran.ua/tarp/article/view/267263), Information and Control systems, Vol 05 - No. 2 (67).
-
-* Arslan, A.K.(2022) [ML-Based Classification System as a Mapping Technique of Massive Open Online Courses](http://www.ijlera.com/papers/v7-i11/5.202211412.pdf), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Heuristics for Evaluating Artificial Intelligence: Appreciating Context in Modeling](http://www.ijlera.com/papers/v7-i11/6.202211413.pdf), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
 

@@ -4,8 +4,6 @@
 
 * Arslan, A.K.(2022) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
-* Arslan, A.K.(2022) [A Benchmark Model for Language Models towards Increased Transparency](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
-
 * Arslan, A.K.(2022) [Heuristics for Evaluating Artificial Intelligence: Appreciating Context in Modeling](http://www.ijlera.com/papers/v7-i11/6.202211413.pdf), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Designing Frameworks for Reliability in Deep Learning Systems](https://everant.org/index.php/etj/article/view/743), Engineering and Technology Journal(ETJ), Vol 07 - No. 02, 2022.

@@ -1,7 +1,5 @@
 **Selected Publications**
 
-* Arslan, A.K.(2022) [A Research Study on Language Models towards Increased Transparency](https://gsarpublishers.com/gjet-vol-1-issue-9-december/), Global Journal of Engineering and Technology (GJET), Vol 01 - No. 9, 2022.
-
 * Arslan, A.K.(2022) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Heuristics for Evaluating Artificial Intelligence: Appreciating Context in Modeling](http://www.ijlera.com/papers/v7-i11/6.202211413.pdf), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 11, 2022.
@@ -9,8 +7,6 @@
 * Arslan, A.K.(2022) [Designing Frameworks for Reliability in Deep Learning Systems](https://everant.org/index.php/etj/article/view/743), Engineering and Technology Journal(ETJ), Vol 07 - No. 02, 2022.
 
 * Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/vol7-iss3.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 03, 2022.
-
-* Arslan, A.K.(2022) [Rethinking Robustness in Machine Learning: Use of Generative Adversarial Networks for Enhanced Robustness](http://www.ijlera.com/vol7-iss2.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 02, 2022.
 
 * Arslan, A.K.(2022) [IMPLEMENTING CONTINUAL LEARNING SCENARIOS: REVIEW OF A ML
 TECHNQIUE](https://www.ijasr.org/paper/IJASR0042719.pdf), International Journal of Applied Science and Research (IJASR), Vol 05 - No. 04, 2022.
@@ -21,8 +17,6 @@ Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JM
 * Arslan, A.K.(2022) [Exploring Models & Techniques For AI-driven Assessment](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JMESRN42350013.pdf), Journal of Multidisciplinary Engineering Science and Research (JMESR), Vol 01 - No. 01, 2022. 
 
 * Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/papers/v7-i03/3.202203337.pdf), International Journal of Latest Engineering Research and Applications, pp 20 - 26, Vol 07 - No. 03, 2022. 
-
-* Arslan, A.K.(2022) [USE OF GENERATIVE ADVERSARIAL NETWORKS FOR ENHANCED ROBUSTNESS](https://saspublishers.com/journal-details/sjet/116/1104/), Scholars Journal of Engineering and Technology, Volume:10:3. 
 
 * Arslan, A.K.(2022) [RETHINKING ROBUSTNESS IN MACHINE LEARNING: EXPLORING USE OF GENERATIVE ADVERSARIAL NETWORKS](http://www.ijarcs.info/index.php/Ijarcs/article/view/6801), International Journal of Advanced Research in Computer Science, Volume:13:1. 
 

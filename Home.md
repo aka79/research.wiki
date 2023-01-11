@@ -8,8 +8,6 @@
 
 * Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/vol7-iss3.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 03, 2022.
 
-* Arslan, A.K.(2022) [IMPLEMENTING CONTINUAL LEARNING SCENARIOS: REVIEW OF A ML
-TECHNQIUE](https://www.ijasr.org/paper/IJASR0042719.pdf), International Journal of Applied Science and Research (IJASR), Vol 05 - No. 04, 2022.
 
 * Arslan, A.K.(2022) [Overcoming Informational Vulnerabilities By
 Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JMESRN42350017.pdf), Journal of Multidisciplinary Engineering Science and Research (JMESR), Vol 01 - No. 01, 2022. 
@@ -29,8 +27,6 @@ Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JM
 * Arslan, A.K.(2021) [A Design Framework For Auditing AI](https://www.jmest.org/wp-content/uploads/JMESTN42353353.pdf), Journal of Multidisciplinary Engineering Science and Technology, Volume:7:10. 
 
 * Arslan, A.K.(2021) [AN EMPIRICAL MODEL FOR EXPLORING AI IN GOVERNMENT: PUTTING SOCIO-TECHNOLOGICAL SYSTEMS PERSPECTIVES INTO USE](https://doi.org/10.24297/ijct.v21i.8999), INTERNATIONAL JOURNAL OF COMPUTERS & TECHNOLOGY , Volume 21, pp 14-25. 
-
-* Arslan, A.K.(2021) [MODEL CREATION FOR AI IN A GRAPHIC PROGRAMMING ENVIRONMENT THROUGH OPEN-SOURCE BLOCK-BASED PROGRAMMING](https://www.semanticscholar.org/paper/MODEL-CREATION-FOR-AI-IN-A-GRAPHIC-PROGRAMMING-Arslan/73987d1450ba7c80836ba8a87f7eb2f19fbb1217), International Journal of Advanced Research in Computer Science . Mar/Apr2021, Vol. 12 Issue 2, p18-24.
 
 * Arslan, A.K.(2021) [A Development Framework for a Conversational Agent to Explore Machine Learning Concepts](https://www.csitcp.com/abstract/11/1110csit04), Computer Science & Engineering - Information Technology - Information Systems,Vol 11 (10). 
 

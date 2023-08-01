@@ -76,6 +76,8 @@ Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-conten
 
 * Kok, A. (2010). [From Fundamentalists to Structuralists: Bridging the Digital Divide](https://www.learntechlib.org/p/194477/) Journal of Educational Technology, 7(3), 1-12.
 
+* Kok, A. (2010). [Creative Design Environments: A Small-scale Case Study](https://www.itdl.org/Journal/Apr_09/article01.htm) ITDL, 6(4).
+
 * Kok, A. (2009) [Understanding the Technology Enhanced Learning Environments from A Cognitive Perspective](https://files.eric.ed.gov/fulltext/EJ1065719.pdf) CCSE, 2(4).
 
 **Books**

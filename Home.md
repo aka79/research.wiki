@@ -1,14 +1,15 @@
 **Selected Publications**
 
 
-* Arslan, A.K.(2022) [Exploring Challenges of Developing Human-Centric Ai Systems for Ux Designers](https://currentscience.info/index.php/cs/article/view/166/52), Journal of Current Science, Vol 01), No. 02, pp. 66− 273, 2023.
+* Arslan, A.K.(2023) [Use of Chatgpt for Integrated Design Environments: A Quality Model for Chatgpt](https://currentopinion.be/index.php/co/article/view/231/72), Current Opinion, Vol 03, No. 04, pp. 354− 361, 2023.
 
-* Arslan, A.K.(2022) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
+* Arslan, A.K.(2023) [Exploring Challenges of Developing Human-Centric Ai Systems for Ux Designers](https://currentscience.info/index.php/cs/article/view/166/52), Journal of Current Science, Vol 01, No. 02, pp. 66− 73, 2023.
+
+* Arslan, A.K.(2023) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Designing Frameworks for Reliability in Deep Learning Systems](https://everant.org/index.php/etj/article/view/743), Engineering and Technology Journal(ETJ), Vol 07 - No. 02, 2022.
 
 * Arslan, A.K.(2022) [Tactics, Techniques and Procedure to Avoid Harmful AI: Exploring Web Search Queries](http://www.ijlera.com/vol7-iss3.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 07 - No. 03, 2022.
-
 
 * Arslan, A.K.(2022) [Overcoming Informational Vulnerabilities By
 Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JMESRN42350017.pdf), Journal of Multidisciplinary Engineering Science and Research (JMESR), Vol 01 - No. 01, 2022. 

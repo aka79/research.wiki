@@ -1,9 +1,10 @@
 **Selected Publications**
 
+* Arslan, A.K.(2023) [Progressing towards Participatory AI: A Safety Evaluation Framework](http://www.ijlera.com/vol8-iss8.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 08 - No. 08, 2023.
 
-* Arslan, A.K.(2023) [Use of Chatgpt for Integrated Design Environments: A Quality Model for Chatgpt](https://currentopinion.be/index.php/co/article/view/231/72), Current Opinion, Vol 03, No. 04, pp. 354− 361, 2023.
+* Arslan, A.K.(2023) [Use of ChatGpt for Integrated Design Environments: A Quality Model for Chatgpt](https://currentopinion.be/index.php/co/article/view/231/72), Current Opinion, Vol 03, No. 04, pp. 354− 361, 2023.
 
-* Arslan, A.K.(2023) [Exploring Challenges of Developing Human-Centric Ai Systems for Ux Designers](https://currentscience.info/index.php/cs/article/view/166/52), Journal of Current Science, Vol 01, No. 02, pp. 66− 73, 2023.
+* Arslan, A.K.(2023) [Exploring Challenges of Developing Human-Centric AI Systems for UX Designers](https://currentscience.info/index.php/cs/article/view/166/52), Journal of Current Science, Vol 01, No. 02, pp. 66− 73, 2023.
 
 * Arslan, A.K.(2023) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 

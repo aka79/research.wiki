@@ -1,5 +1,9 @@
 **Selected Publications**
 
+* Arslan, A.K.(2023) [A Design Framework for Developing Advanced and Intelligent Learning Ecosystems](https://gsarpublishers.com/abstract-580/), Global Scientific and Academic Research, Vol 02 - No. 10, 2023.
+
+* Arslan, A.K.(2023) [An Evaluation Framework for Participatory AI](https://gsarpublishers.com/abstract-579/), Global Scientific and Academic Research, Vol 02 - No. 10, 2023.
+
 * Arslan, A.K.(2023) [Progressing towards Participatory AI: A Safety Evaluation Framework](http://www.ijlera.com/vol8-iss8.html), International Journal of Latest Engineering Research and Applications (IJLERA), Vol 08 - No. 08, 2023.
 
 * Arslan, A.K.(2023) [Use of ChatGpt for Integrated Design Environments: A Quality Model for Chatgpt](https://currentopinion.be/index.php/co/article/view/231/72), Current Opinion, Vol 03, No. 04, pp. 354− 361, 2023.

@@ -1,5 +1,7 @@
 **Selected Publications**
 
+* Arslan, A.K.(2023) [The Battle against ‘Mis- & Dis-information’](https://networkreadinessindex.org/the-battle-against-mis-and-disinformation/), Network Readiness Index, Portulans Institute & University of Oxford.
+
 * Arslan, A.K.(2023) [A Design Framework for Developing Advanced and Intelligent Learning Ecosystems](https://gsarpublishers.com/abstract-580/), Global Scientific and Academic Research, Vol 02 - No. 10, 2023.
 
 * Arslan, A.K.(2023) [An Evaluation Framework for Participatory AI](https://gsarpublishers.com/abstract-579/), Global Scientific and Academic Research, Vol 02 - No. 10, 2023.

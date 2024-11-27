@@ -1,8 +1,6 @@
 **Selected Publications**
 
-* Arslan, A.K.(2023)  [Exploring Challenges in Applying Foundation and Generative Models in AI](https://hspublishing.org/JRECS/issue/view/22), Journal of Research in Engineering and Computer Sciences, Vol. 1 No. 2 (2023).
-
-* Arslan, A.K.(2023) [The Battle against ‘Mis- & Dis-information](https://networkreadinessindex.org/the-battle-against-mis-and-disinformation/), Network Readiness Index, Portulans Institute & University of Oxford.
+* Arslan, A.K.(2024)  [Exploring Challenges in Applying Foundation and Generative Models in AI](https://hspublishing.org/JRECS/issue/view/22), Journal of Research in Engineering and Computer Sciences, Vol. 1 No. 2 (2024).
 
 * Arslan, A.K.(2023) [A Design Framework for Developing Advanced and Intelligent Learning Ecosystems](https://gsarpublishers.com/abstract-580/), Global Scientific and Academic Research, Vol 02 - No. 10, 2023.
 
@@ -14,7 +12,7 @@
 
 * Arslan, A.K.(2023) [Exploring Challenges of Developing Human-Centric AI Systems for UX Designers](https://currentscience.info/index.php/cs/article/view/166/52), Journal of Current Science, Vol 01, No. 02, pp. 66− 73, 2023.
 
-* Arslan, A.K.(2023) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
+* Arslan, A.K.(2022) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Designing Frameworks for Reliability in Deep Learning Systems](https://everant.org/index.php/etj/article/view/743), Engineering and Technology Journal(ETJ), Vol 07 - No. 02, 2022.
 

@@ -1,5 +1,7 @@
 **Selected Publications**
 
+* Arslan, A.K.(2024)  [Designing and Evaluating a Metacognitive AI System for Enhanced Human-AI Collaboration: A Woz Approach](https://everant.org/index.php/etj/article/view/1627), Engineering and Technology Journal, Vol. 9 No. 11 (2024).
+
 * Arslan, A.K.(2024)  [Exploring Challenges in Applying Foundation and Generative Models in AI](https://hspublishing.org/JRECS/issue/view/22), Journal of Research in Engineering and Computer Sciences, Vol. 1 No. 2 (2024).
 
 * Arslan, A.K.(2023) [A Design Framework for Developing Advanced and Intelligent Learning Ecosystems](https://gsarpublishers.com/abstract-580/), Global Scientific and Academic Research, Vol 02 - No. 10, 2023.

@@ -14,6 +14,10 @@
 
 * Arslan, A.K.(2023) [Exploring Challenges of Developing Human-Centric AI Systems for UX Designers](https://currentscience.info/index.php/cs/article/view/166/52), Journal of Current Science, Vol 01, No. 02, pp. 66− 73, 2023.
 
+* Arslan, A.K.(2022)  [Towards Increased Transparency of LLMs](http://ijlret.com/Papers/Vol-08-issue-11/2.B2022297.pdf), Current Opinion, CO 2 (6), 228− 235.
+
+* Arslan, A.K.(2022)  [A Benchmark Model for Language Models](http://ijlret.com/Papers/Vol-08-issue-11/2.B2022297.pdf), Current Opinion, CO 2 (6), 228− 235.
+
 * Arslan, A.K.(2022) [A Reliability Framework Design in Deep Learning Systems](http://www.ijlret.com/current-issue.html), International Journal of Latest Research in Engineering and Technology (IJLRET), Vol 08 - No. 11, 2022.
 
 * Arslan, A.K.(2022) [Designing Frameworks for Reliability in Deep Learning Systems](https://everant.org/index.php/etj/article/view/743), Engineering and Technology Journal(ETJ), Vol 07 - No. 02, 2022.

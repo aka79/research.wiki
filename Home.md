@@ -104,3 +104,10 @@ Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-conten
 
 * Kok, A. (2014). [The Use of Online Collaboration Tools for Employee Volunteering: A Case Study of IBM's CSC Program](https://www.amazon.com/Online-Collaboration-Tools-Employee-Volunteering/dp/879337917X/ref=sr_1_3?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-3&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) River Publishing
 
+Conferences
+
+Arslan,A.(2025) Enhancing Educational QA Systems: Integrating Knowledge Graphs and Large Language Models for Context-Aware Learning 6th International Conference on Signal Processing, VLSI Design & Communication Systems (SVC 2025)
+
+* Arslan,A. (2025). [6th International Conference on Signal Processing, VLSI Design & Communication Systems (SVC 2025)](https://acsty2025.org/ps/svc-ps.html) Enhancing Educational QA Systems: Integrating Knowledge Graphs and Large Language Models for Context-Aware Learning
+
+

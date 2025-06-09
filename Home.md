@@ -102,6 +102,8 @@ Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-conten
 
 **Books**
 
+* Kok, A., Youssef A. (2025) [Navigating the Intersection of AI Policy, Technology, and Governance](https://www.amazon.com/Cultural-Behavioral-Considerations-Electronic-Collaboration/dp/1466695560/ref=sr_1_5?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-5&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) IGI Publishers
+
 * Kok, A. (2017). [Cultural, Behavioral, and Social Considerations in Electronic Collaboration](https://www.amazon.com/Cultural-Behavioral-Considerations-Electronic-Collaboration/dp/1466695560/ref=sr_1_5?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-5&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) IGI Publishers
 
 * Kok, A. (2016). [Proliferation of Open Government Initiatives and Systems (Advances in Electronic Government, Digital Divide, and Regional Development](https://www.amazon.com/Proliferation-Government-Initiatives-Electronic-Development/dp/1522549870/ref=sr_1_8?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-8&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) River Publishing

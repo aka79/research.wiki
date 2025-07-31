@@ -102,7 +102,7 @@ Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-conten
 
 **Books**
 
-* Kok, A., Youssef A. (2025) [Navigating the Intersection of AI Policy, Technology, and Governance](https://www.amazon.com/Cultural-Behavioral-Considerations-Electronic-Collaboration/dp/1466695560/ref=sr_1_5?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-5&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) IGI Publishers
+* Kok, A., Youssef A. (2025) [Navigating the Intersection of AI Policy, Technology, and Governance](https://www.igi-global.com/book/navigating-intersection-policy-technology-governance/362150#:~:text=Navigating%20the%20Intersection%20of%20AI%20Policy%2C%20Technology%2C%20and%20Governance%20delves,rapid%20advancement%20of%20AI%20technologies.) IGI Publishers
 
 * Kok, A. (2017). [Cultural, Behavioral, and Social Considerations in Electronic Collaboration](https://www.amazon.com/Cultural-Behavioral-Considerations-Electronic-Collaboration/dp/1466695560/ref=sr_1_5?dchild=1&qid=1634677475&qsid=136-8298283-7879913&refinements=p_27%3AAyse+Kok&s=books&sr=1-5&sres=147009620X%2C1409260291%2C879337917X%2C0739193635%2C1466695560%2C6056628108%2C8793609574%2C1522549870%2C1445223562) IGI Publishers
 

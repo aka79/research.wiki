@@ -114,4 +114,9 @@ Learning Tools for Reflective Thinking](https://infonomics-society.org/wp-conten
 
 * Arslan,A. (2025). [6th International Conference on Signal Processing, VLSI Design & Communication Systems (SVC 2025)](https://acsty2025.org/ps/svc-ps.html) Enhancing Educational QA Systems: Integrating Knowledge Graphs and Large Language Models for Context-Aware Learning
 
+**Program Commitee**
 
+
+* [38th Conference on Neural Information Processing Systems (NeurIPS)](https://neurips.cc/virtual/2024/index.html), Review Board Member
+* [6th International Conference on Signal Processing, VLSI Design & Communication Systems (SVC 2025)](https://acsty2025.org/ps/svc-ps.html)
+* [6th International Conference on Semantic and Natural Langugae (SVC 2025)](https://acsit2025.org/snlp/committee)

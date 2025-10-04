@@ -1,5 +1,7 @@
 **Selected Publications**
 
+* Arslan, A.K.(2025)  [Advancing AI Governance: Challenges and Opportunities for Reliable Evaluations, Verification, and Regulatory Compliance](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5182219), SSRN (2025).
+
 * Arslan, A.K.(2025)  [Re-conceptualizing LLMs as Tool-Makers](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5172969), SSRN (2025).
 
 * Arslan, A.K.(2024)  [Enhancing Educational QA Systems: Integrating Knowledge Graphs and Large Language Models for Context-Aware Learning](https://everant.org/index.php/etj/article/view/1707), Engineering and Technology Journal, Vol. 10 No. 11 (2025).

@@ -95,6 +95,8 @@ Means Of Ai-Driven Methods](http://www.jmesr.co.uk/wp-content/uploads/2022/07/JM
 
 * Kok, A. (2014) [A Conceptual Design Model for CBT Development: A NATO Case Study](https://www.learntechlib.org/p/159185/) Education and Information Technologies, 19(1), pp. 193-207.
 
+* Kok, A. (2013) [How to Manage the Inclusion of E-Learning in Learning Strategy: Insights from a Turkish Banking Institution](https://online-journals.org/index.php/i-jac/article/view/2341) iJac, 6(1).
+
 * Kok, A. (2013) [Behind the Scenes with a Video Training Platform: The Challenges of Researching the Provision of Open Educational Resources](https://m.scirp.org/papers/36990) AIT, 3(4).
 
 * Kok, A. (2010) [DEMYSTIFYING VIRTUAL COMMUNITIES OF PRACTICE: A Case Study of IBM.](https://web.a.ebscohost.com/abstract?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=13026488&AN=52686861&h=0qjg5wwyMxprP5VcdCg4F8Pq8oJiYTVYvWJ%2f9%2fkvf5%2fkGZjfmO7bayuTHvI2xgbyuR2lO36g6Qt%2fzfScCnWjXg%3d%3d&crl=c&resultNs=AdminWebAuth&resultLocal=ErrCrlNotAuth&crlhashurl=login.aspx%3fdirect%3dtrue%26profile%3dehost%26scope%3dsite%26authtype%3dcrawler%26jrnl%3d13026488%26AN%3d52686861) TOJDE, 11(3).

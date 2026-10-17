@@ -1,6 +1,6 @@
 **Selected Publications**
 
-* Arslan, A.K.(2026)  [From Digital to AI-Enabled Public Innovation: A Theoretical Framework for AI-Era Government](https://jamsjournal.org/JAMS/article/view/680), Journal of Advanced Multidisciplinary Studies (JAMS), 1(2), Page 2382-2389.
+* Arslan, A.K.(2026)  [Engineering the Next Architecture for Human-Agent Collaboration](https://jamsjournal.org/JAMS/article/view/801), Journal of Advanced Multidisciplinary Studies (JAMS), 1(3).
 
 * Arslan, A.K.(2026)  [Documentation as Infrastructure for Agentic AI](https://hspublishing.org/JRECS/article/view/1479), Journal of Research in Engineering and Computer Sciences (2026).
 

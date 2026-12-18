@@ -1,7 +1,7 @@
 **Selected Publications**
 
 
-Arslan, A.K. (2026). [Türkiye: National Artificial Intelligence Strategy (2021–2025) – Implementation, Governance, and Policy Assessment] (https://www.intgovforum.org/en/content/annex-10-t%C3%BCrkiye), United Nations Internet Governance Forum (IGF), Annex 10.
+* Arslan, A.K. (2026). [Türkiye: National Artificial Intelligence Strategy (2021–2025) – Implementation, Governance, and Policy Assessment] (https://www.intgovforum.org/en/content/annex-10-t%C3%BCrkiye), United Nations Internet Governance Forum (IGF), Annex 10.
 
 * Arslan, A.K.(2026)  [Engineering the Next Architecture for Human-Agent Collaboration](https://jamsjournal.org/JAMS/article/view/801), Journal of Advanced Multidisciplinary Studies (JAMS), 1(3).
 
